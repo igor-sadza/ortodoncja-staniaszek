@@ -1,59 +1,31 @@
-body{--ink:#243a32;--muted:#617269;--line:#dce3db;--paper:#fbfaf7;--green:#e9efe7;--accent:#31594a;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,sans-serif;margin:0}
-    body *{box-sizing:border-box}
-    body a{color:inherit;text-decoration:none}
-    body a:hover{text-decoration:underline;text-underline-offset:4px}
-    body .wrap{padding-inline:6%;max-width:1060px;margin:auto}
-    body header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:22px;border-bottom:1px solid var(--line)}
-    body .brand{display:flex;gap:12px;align-items:center;min-width:0}
-    body .mark{display:grid;place-items:center;flex:none;width:47px;height:47px;border:1px solid #8da597;border-radius:50%;font:25px Georgia,serif;letter-spacing:-3px;padding-right:3px;color:var(--accent)}
-    body .brand-name{font:20px/1.15 Georgia,serif;display:block}
-    body .brand-sub{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:var(--muted);display:block;margin-top:5px}
-    body .navigation{display:flex;gap:19px;font-size:12px}
-    body .topphone{white-space:nowrap;font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px;color:var(--accent)}
-    body .topphone svg,body .icon svg{width:17px;height:17px;vertical-align:middle}
-    body h1,body h2,body h3{margin:0;font-family:Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.7px}
-    body .hero{padding-block:52px 44px;display:grid;grid-template-columns:1.24fr .9fr;gap:30px;align-items:center}
-    body .location{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:15px}
-    body h1{font-size:clamp(34px,5.25vw,56px);letter-spacing:-1.6px}
-    body .hero p{color:var(--muted);margin:18px 0 0;max-width:380px}
-    body .contact{background:var(--green);padding:26px 24px;border-top:2px solid #92a99a}
-    body .contact-label{font-size:12px;color:var(--muted)}
-    body .number{display:block;font:clamp(24px,3.8vw,36px)/1.2 Georgia,serif;letter-spacing:-.6px;color:var(--accent);margin:8px 0 14px;white-space:nowrap}
-    body .mail{font-size:15px;overflow-wrap:anywhere;display:flex;gap:9px;align-items:center}
-    body .note{font-size:12px;color:var(--muted);border-top:1px solid #cbd9cc;margin:18px 0 0;padding-top:12px}
-    body .section{padding-block:35px;border-top:1px solid var(--line)}
-    body h2{font-size:29px;margin-bottom:24px}
-    body .locations{display:grid;grid-template-columns:1fr 1fr;gap:34px}
-    body .office + .office{border-left:1px solid var(--line);padding-left:34px}
-    body .office h3{font-size:26px;margin:0 0 8px}
-    body .address{font-size:15px;color:var(--muted);margin:0 0 14px}
-    body .hours-title{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:600;margin-bottom:7px}
-    body .hours{margin:0 0 16px;font-size:13px;max-width:265px}
-    body .hours div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid #e8ebe5}
-    body .hours dt,body .hours dd{margin:0}
-    body .office-note{color:var(--muted);font-size:15px;margin:0 0 16px}
-    body .route{display:inline-flex;align-items:center;gap:7px;color:var(--accent);font-size:13px;font-weight:600}
-    body .services{display:grid;grid-template-columns:repeat(2,1fr);column-gap:34px}
-    body .services div{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
-    body .check{width:6px;height:6px;background:#769583;border-radius:50%;flex:none}
-    body .about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
-    body .about h2{margin-bottom:0}
-    body .about p{margin:0;color:var(--muted)}
-    body footer{background:#e8ede6;padding-block:22px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px}
-    @media(max-width:760px){body .navigation{display:none}body .hero{grid-template-columns:1fr;gap:24px;padding-block:32px}body .brand-name{font-size:18px}body .contact{padding:21px}body .number{font-size:33px}body .about{grid-template-columns:1fr;gap:12px}}
-    @media(max-width:500px){body header{flex-wrap:wrap;padding-block:17px;gap:12px}body .topphone{margin-left:59px;font-size:14px}body .locations{grid-template-columns:1fr;gap:24px}body .office + .office{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}body .services{grid-template-columns:1fr}body .section{padding-block:26px}}
-body a:focus-visible {outline: 3px solid #31594a; outline-offset: 4px; border-radius: 2px}
-.skip-link{position:absolute;left:1rem;top:-5rem;padding:10px 16px;background:#fff;z-index:2}
+:root{color-scheme:light;--ink:#243a32;--muted:#586960;--line:#dce3db;--paper:#fbfaf7;--green:#e9efe7;--accent:#31594a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:2px}
+.wrap{max-width:820px;margin:auto;padding:clamp(28px,6vw,72px) 24px 24px}
+.identity{text-align:center;margin-bottom:32px}
+.mark{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 20px;border:1px solid #8da597;border-radius:50%;font:34px Georgia,serif;letter-spacing:-3px;padding-right:3px;color:var(--accent)}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:-1.6px}
+.subtitle{margin:10px 0 2px;font-size:18px}
+.cities{margin:0;color:var(--muted);font-size:15px}
+.contact{text-align:center;background:var(--green);border:1px solid #d5dfd4;border-radius:12px;padding:24px 16px}
+.contact h2{font:500 14px/1.5 system-ui,sans-serif;color:var(--muted)}
+.number{display:block;width:fit-content;margin:6px auto;font-size:clamp(30px,7vw,46px);font-weight:550;letter-spacing:-1px;text-decoration:none;line-height:1.4;font-variant-numeric:tabular-nums}
+.number:hover{text-decoration:underline}
+.mail{display:inline-block;overflow-wrap:anywhere;padding:8px 0}
+.note{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.locations{display:grid;grid-template-columns:1fr 1fr;margin-top:30px}
+.locations article{padding:10px 26px 8px}
+.locations article+article{border-left:1px solid var(--line)}
+.locations h2{font-size:28px;margin-bottom:12px}
+address{font-style:normal}
+.hours{color:var(--muted);font-size:14px;margin:12px 0 2px}
+.route{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:600}
+.scope{border-top:1px solid var(--line);margin:26px 0 0;padding:20px 8px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:12px}
+.skip-link{position:absolute;left:1rem;top:-8rem;background:white;padding:10px}
 .skip-link:focus{top:1rem}
-body .contact .note{font-size:14px}
-body .office-note{font-size:14px}
-body .route{min-height:44px}
-body .contact .number{display:inline-block}
-body .topphone{min-height:44px}
-@media (max-width:320px){body .number{font-size:28px}body .topphone{margin-left:0}}
-
-
-body .doctor-title{font:14px Arial,sans-serif;color:#617269;letter-spacing:0}
-body .hero>div,body .contact{min-width:0}
-body h1{overflow-wrap:normal}
-body .navigation a{padding:9px 0}
+@media(max-width:520px){.wrap{padding-inline:20px}.identity{margin-bottom:24px}.locations{grid-template-columns:1fr;margin-top:18px}.locations article{padding:18px 4px}.locations article+article{border-left:0;border-top:1px solid var(--line)}.scope{margin-top:8px}}
